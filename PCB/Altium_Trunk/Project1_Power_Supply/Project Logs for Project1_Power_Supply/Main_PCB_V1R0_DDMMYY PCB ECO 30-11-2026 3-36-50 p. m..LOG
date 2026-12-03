@@ -1,0 +1,25 @@
+Removed Pin From Net: NetName=-12V0 Pin=C220-2
+Removed Pin From Net: NetName=-12V0 Pin=C221-2
+Removed Pin From Net: NetName=-12V0 Pin=C224-2
+Removed Pin From Net: NetName=-12V0 Pin=C225-2
+Removed Pin From Net: NetName=-12V0 Pin=CON7-1
+Removed Pin From Net: NetName=-12V0 Pin=CON7-1
+Removed Pin From Net: NetName=-12V0 Pin=D200-2
+Removed Pin From Net: NetName=-12V0 Pin=R210-1
+Removed Pin From Net: NetName=-12V0 Pin=R212-1
+Removed Pin From Net: NetName=-12V0 Pin=T207-1
+Removed Pin From Net: NetName=-12V0 Pin=U203-7
+Change Net Name : Old Net Name=-12V0 New Net Name=GND
+Added Pin To Net: NetName=-12V0 Pin=C220-2
+Added Pin To Net: NetName=-12V0 Pin=C221-2
+Added Pin To Net: NetName=-12V0 Pin=C224-2
+Added Pin To Net: NetName=-12V0 Pin=C225-2
+Added Pin To Net: NetName=-12V0 Pin=CON7-1
+Added Pin To Net: NetName=-12V0 Pin=CON7-1
+Added Pin To Net: NetName=-12V0 Pin=D200-2
+Added Pin To Net: NetName=-12V0 Pin=R210-1
+Added Pin To Net: NetName=-12V0 Pin=R212-1
+Added Pin To Net: NetName=-12V0 Pin=T207-1
+Added Pin To Net: NetName=-12V0 Pin=U203-7
+Added Net: Name=-12V0
+Added Rule: Name=Schematic Supply Nets_2

@@ -1,0 +1,234 @@
+Board Information Report
+Filename     : D:\Universidad\IX semestre\Prototipado Electronico\Projectos\Project_1_Alexis\PCB\Altium_Trunk\Project1_Power_Supply\Main_PCB_V1R0_DDMMYY.PcbDoc
+Date         : 3/12/2026
+Time         : 12:43:00 a. m.
+Time Elapsed : 00:00:00
+
+General
+    Board Size, 180.467mmx123.571mm
+    Components on board, 96
+count : 2
+
+Routing Information
+    Routing completion, 100,00%
+    Connections, 175
+    Connections routed, 175
+    Connections remaining, 0
+count : 4
+
+Layer, Arcs, Pads, Vias, Tracks, Texts, Fills, Regions, ComponentBodies
+    Top Layer, 0, 153, 0, 53, 0, 0, 38, 0
+    Bottom Layer, 0, 0, 0, 20, 0, 0, 7, 0
+    Mechanical 1, 1, 0, 0, 8, 0, 0, 2, 72
+    Mechanical 2, 2, 0, 0, 13, 15, 0, 14, 0
+    Mechanical 6, 8, 0, 0, 36, 0, 0, 0, 0
+    Mechanical 7, 0, 0, 0, 0, 0, 0, 17, 0
+    Mechanical 8, 0, 0, 0, 0, 0, 0, 13, 0
+    Mechanical 9, 0, 0, 0, 0, 0, 0, 42, 0
+    Mechanical 13, 6, 0, 0, 36, 0, 0, 0, 7
+    Mechanical 15, 0, 0, 0, 71, 0, 0, 0, 0
+    Multi-Layer, 0, 66, 60, 0, 0, 0, 5, 0
+    Top Paste, 0, 0, 0, 0, 0, 0, 4, 0
+    Top Overlay, 35, 0, 0, 413, 204, 0, 4, 0
+    Top Solder, 0, 0, 0, 0, 0, 0, 0, 0
+    Bottom Solder, 0, 0, 0, 0, 0, 0, 0, 0
+    Bottom Overlay, 11, 0, 0, 0, 0, 0, 0, 0
+    Bottom Paste, 0, 0, 0, 0, 0, 0, 0, 0
+    Drill Guide, 0, 0, 0, 0, 0, 0, 0, 0
+    Keep-Out Layer, 0, 0, 0, 0, 0, 0, 0, 0
+    Drill Drawing, 0, 0, 0, 0, 0, 0, 0, 0
+count : 20
+
+Drill Pairs, Vias
+    Top Layer - Bottom Layer, 60
+count : 1
+
+Layer, Sq.In., Sq.MM., Percent of layer
+    Top Layer, 33,544, 21641,14, 97%
+    Bottom Layer, 34,008, 21940,328, 98%
+count : 2
+
+Non-Plated Hole Size, Pads, Vias
+    0mm, 2, 0
+count : 1
+
+Plated Hole Size, Pads, Vias
+    0mm, 151, 0
+    0.2mm, 0, 18
+    0.3mm, 0, 5
+    0.3048mm, 0, 4
+    0.7mm, 2, 0
+    0.7112mm, 0, 33
+    0.762mm, 11, 0
+    1mm, 2, 0
+    1.2mm, 2, 0
+    1.27mm, 3, 0
+    1.397mm, 8, 0
+    1.6mm, 24, 0
+    1.651mm, 2, 0
+    2.3mm, 8, 0
+count : 14
+
+Non-Plated Slot Size / Length, Pads
+count : 0
+
+Plated Slot Size / Length, Pads
+    47.24mil / 291.34mil, 4
+count : 1
+
+Non-Plated Square Hole Size, Pads
+count : 0
+
+Plated Square Hole Size, Pads
+count : 0
+
+Top Layer Annular Ring Size, Count
+    0.3mm, 18
+    0.3048mm, 4
+    0.381mm, 11
+    0.403mm, 8
+    0.5mm, 5
+    0.53mm, 3
+    0.5588mm, 33
+    0.6mm, 26
+    0.8mm, 2
+    0.8mm, 2
+    0.8001mm, 4
+    0.889mm, 2
+    1.2mm, 8
+count : 13
+
+Mid Layer Annular Ring Size, Count
+    0.3mm, 18
+    0.3048mm, 4
+    0.381mm, 11
+    0.403mm, 8
+    0.5mm, 5
+    0.53mm, 3
+    0.5588mm, 33
+    0.6mm, 26
+    0.8mm, 2
+    0.8mm, 2
+    0.8001mm, 4
+    0.889mm, 2
+    1.2mm, 8
+count : 13
+
+Bottom Layer Annular Ring Size, Count
+    0.3mm, 18
+    0.3048mm, 4
+    0.381mm, 11
+    0.403mm, 8
+    0.5mm, 5
+    0.53mm, 3
+    0.5588mm, 33
+    0.6mm, 26
+    0.8mm, 2
+    0.8mm, 2
+    0.8001mm, 4
+    0.889mm, 2
+    1.2mm, 8
+count : 13
+
+Pad Solder Mask, Count
+    0.05mm, 3
+    0.0508mm, 30
+    0.1016mm, 184
+    0.102mm, 2
+count : 4
+
+Pad Paste Mask, Count
+    -100mm, 4
+    0mm, 215
+count : 2
+
+Pad Pwr/Gnd Expansion, Count
+    0.508mm, 219
+count : 1
+
+Pad Relief Conductor Width, Count
+    0.254mm, 219
+count : 1
+
+Pad Relief Air Gap, Count
+    0.254mm, 219
+count : 1
+
+Pad Relief Entries, Count
+    4, 219
+count : 1
+
+Via Solder Mask, Count
+    0.1016mm, 60
+count : 1
+
+Via Pwr/Gnd Expansion, Count
+    0.508mm, 60
+count : 1
+
+Track Width, Count
+    0.0025mm, 13
+    0.05mm, 44
+    0.0508mm, 36
+    0.1mm, 42
+    0.127mm, 217
+    0.1524mm, 46
+    0.2mm, 14
+    0.254mm, 225
+    0.3mm, 13
+count : 9
+
+Arc Line Width, Count
+    0.0508mm, 8
+    0.1mm, 3
+    0.127mm, 22
+    0.1524mm, 4
+    0.25mm, 3
+    0.254mm, 13
+    0.3mm, 6
+    0.762mm, 4
+count : 8
+
+Arc Radius, Count
+    0.125mm, 3
+    0.1501mm, 6
+    0.1524mm, 4
+    0.3098mm, 4
+    0.5mm, 3
+    0.762mm, 22
+    2mm, 4
+    4mm, 1
+    15.5001mm, 4
+    17.5001mm, 4
+    17.505mm, 8
+count : 11
+
+Arc Degrees, Count
+    90, 8
+    180, 8
+    360, 47
+count : 3
+
+Text Height, Count
+    0.381mm, 1
+    0.635mm, 1
+    0.762mm, 167
+    1.524mm, 31
+    2.032mm, 4
+    2.54mm, 15
+count : 6
+
+Text Width, Count
+    0.127mm, 172
+    0.2032mm, 4
+    0.254mm, 42
+    0.4mm, 1
+count : 4
+
+Net Track Width, Count
+    0.1524mm, 43
+count : 1
+
+Net Via Size, Count
+    1.27mm, 43
+count : 1

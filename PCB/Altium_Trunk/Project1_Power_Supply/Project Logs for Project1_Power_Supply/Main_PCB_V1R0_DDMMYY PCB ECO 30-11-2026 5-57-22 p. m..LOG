@@ -1,0 +1,3 @@
+Removed Pin From Net: NetName=GND Pin=U203-9
+Added Pin To Net: NetName=-12V0 Pin=U203-9
+Added Member To Class: ClassName=200_DC-DC Member=Component R211 4k7 1/10W

@@ -1,0 +1,7 @@
+Change Component Comment : Designator=T213 Old Comment=+24V New Comment=+24V0
+Added Pin To Net: NetName=24V0 Pin=BR100-4
+Added Pin To Net: NetName=24V0 Pin=C100-1
+Added Pin To Net: NetName=24V0 Pin=C101-1
+Added Pin To Net: NetName=24V0 Pin=C102-1
+Added Pin To Net: NetName=24V0 Pin=C103-1
+Change Net Name : Old Net Name=24V0 New Net Name=+24V0

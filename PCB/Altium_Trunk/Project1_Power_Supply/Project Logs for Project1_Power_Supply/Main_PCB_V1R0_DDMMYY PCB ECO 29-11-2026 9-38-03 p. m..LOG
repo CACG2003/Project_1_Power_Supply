@@ -1,0 +1,5 @@
+Added Pin To Net: NetName=24V0 Pin=C214-1
+Added Pin To Net: NetName=24V0 Pin=C220-1
+Added Pin To Net: NetName=24V0 Pin=T205-1
+Added Pin To Net: NetName=24V0 Pin=U203-2
+Added Member To Class: ClassName=100_AC-DC Member=Component C103 10000uF 50V

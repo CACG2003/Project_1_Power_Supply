@@ -1,0 +1,193 @@
+Added Component: Designator=CON1(Con_1x1_TH_FASTON_6.3mm)
+Add component (AddParameter): Name = "Alternate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.lcsc.com/es/product-detail/C305817.html?s_z=n_q_C305817&globalKeyword=C305817"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "DATASHEET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://www.lcsc.com/datasheet/C305817.pdf?spm=wm.sxq.inf.ggs&lcsc_vid=QlINX1wFTwRcUQcHRFYIVlMHEVJaX1ZUEgQMU1UDT1QxVlNfQ1lYUlxRQ1VcXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4LFEs%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified by"; Value = "C.A.Cuaspa"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20261116"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "726386-2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reel Stock"; Value = "N/A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "C305817"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Usage"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=CON2(Con_1x1_TH_FASTON_6.3mm)
+Add component (AddParameter): Name = "Alternate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.lcsc.com/es/product-detail/C305817.html?s_z=n_q_C305817&globalKeyword=C305817"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "DATASHEET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://www.lcsc.com/datasheet/C305817.pdf?spm=wm.sxq.inf.ggs&lcsc_vid=QlINX1wFTwRcUQcHRFYIVlMHEVJaX1ZUEgQMU1UDT1QxVlNfQ1lYUlxRQ1VcXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4LFEs%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified by"; Value = "C.A.Cuaspa"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20261116"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "726386-2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reel Stock"; Value = "N/A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "C305817"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Usage"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=CON3(Con_1x1_TH_FASTON_6.3mm)
+Add component (AddParameter): Name = "Alternate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.lcsc.com/es/product-detail/C305817.html?s_z=n_q_C305817&globalKeyword=C305817"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "DATASHEET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://www.lcsc.com/datasheet/C305817.pdf?spm=wm.sxq.inf.ggs&lcsc_vid=QlINX1wFTwRcUQcHRFYIVlMHEVJaX1ZUEgQMU1UDT1QxVlNfQ1lYUlxRQ1VcXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4LFEs%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified by"; Value = "C.A.Cuaspa"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20261116"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "726386-2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reel Stock"; Value = "N/A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "C305817"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Usage"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=CON4(Con_1x1_TH_FASTON_6.3mm)
+Add component (AddParameter): Name = "Alternate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.lcsc.com/es/product-detail/C305817.html?s_z=n_q_C305817&globalKeyword=C305817"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "DATASHEET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://www.lcsc.com/datasheet/C305817.pdf?spm=wm.sxq.inf.ggs&lcsc_vid=QlINX1wFTwRcUQcHRFYIVlMHEVJaX1ZUEgQMU1UDT1QxVlNfQ1lYUlxRQ1VcXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4LFEs%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified by"; Value = "C.A.Cuaspa"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20261116"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "726386-2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reel Stock"; Value = "N/A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "C305817"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Usage"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=CON5(Con_1x1_TH_FASTON_6.3mm)
+Add component (AddParameter): Name = "Alternate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.lcsc.com/es/product-detail/C305817.html?s_z=n_q_C305817&globalKeyword=C305817"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "DATASHEET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://www.lcsc.com/datasheet/C305817.pdf?spm=wm.sxq.inf.ggs&lcsc_vid=QlINX1wFTwRcUQcHRFYIVlMHEVJaX1ZUEgQMU1UDT1QxVlNfQ1lYUlxRQ1VcXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4LFEs%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified by"; Value = "C.A.Cuaspa"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20261116"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "726386-2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reel Stock"; Value = "N/A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "C305817"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Usage"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=CON6(Con_1x1_TH_FASTON_6.3mm)
+Add component (AddParameter): Name = "Alternate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.lcsc.com/es/product-detail/C305817.html?s_z=n_q_C305817&globalKeyword=C305817"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "DATASHEET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://www.lcsc.com/datasheet/C305817.pdf?spm=wm.sxq.inf.ggs&lcsc_vid=QlINX1wFTwRcUQcHRFYIVlMHEVJaX1ZUEgQMU1UDT1QxVlNfQ1lYUlxRQ1VcXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4LFEs%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified by"; Value = "C.A.Cuaspa"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20261116"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "726386-2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reel Stock"; Value = "N/A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "C305817"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Usage"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=CON7(Con_1x1_TH_FASTON_6.3mm)
+Add component (AddParameter): Name = "Alternate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.lcsc.com/es/product-detail/C305817.html?s_z=n_q_C305817&globalKeyword=C305817"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "DATASHEET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://www.lcsc.com/datasheet/C305817.pdf?spm=wm.sxq.inf.ggs&lcsc_vid=QlINX1wFTwRcUQcHRFYIVlMHEVJaX1ZUEgQMU1UDT1QxVlNfQ1lYUlxRQ1VcXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4LFEs%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified by"; Value = "C.A.Cuaspa"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20261116"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "726386-2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reel Stock"; Value = "N/A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "C305817"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Usage"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=CON8(Con_1x1_TH_FASTON_6.3mm)
+Add component (AddParameter): Name = "Alternate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.lcsc.com/es/product-detail/C305817.html?s_z=n_q_C305817&globalKeyword=C305817"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "DATASHEET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://www.lcsc.com/datasheet/C305817.pdf?spm=wm.sxq.inf.ggs&lcsc_vid=QlINX1wFTwRcUQcHRFYIVlMHEVJaX1ZUEgQMU1UDT1QxVlNfQ1lYUlxRQ1VcXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4LFEs%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified by"; Value = "C.A.Cuaspa"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20261116"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "726386-2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reel Stock"; Value = "N/A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "C305817"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Usage"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=CON9(Con_1x1_TH_FASTON_6.3mm)
+Add component (AddParameter): Name = "Alternate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.lcsc.com/es/product-detail/C305817.html?s_z=n_q_C305817&globalKeyword=C305817"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "DATASHEET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://www.lcsc.com/datasheet/C305817.pdf?spm=wm.sxq.inf.ggs&lcsc_vid=QlINX1wFTwRcUQcHRFYIVlMHEVJaX1ZUEgQMU1UDT1QxVlNfQ1lYUlxRQ1VcXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4LFEs%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified by"; Value = "C.A.Cuaspa"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20261116"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "726386-2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reel Stock"; Value = "N/A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "C305817"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Usage"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=CON10(Con_1x1_TH_FASTON_6.3mm)
+Add component (AddParameter): Name = "Alternate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.lcsc.com/es/product-detail/C305817.html?s_z=n_q_C305817&globalKeyword=C305817"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "DATASHEET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://www.lcsc.com/datasheet/C305817.pdf?spm=wm.sxq.inf.ggs&lcsc_vid=QlINX1wFTwRcUQcHRFYIVlMHEVJaX1ZUEgQMU1UDT1QxVlNfQ1lYUlxRQ1VcXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4LFEs%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified by"; Value = "C.A.Cuaspa"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20261116"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "726386-2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reel Stock"; Value = "N/A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "C305817"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Usage"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=CON11(Con_1x1_TH_FASTON_6.3mm)
+Add component (AddParameter): Name = "Alternate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.lcsc.com/es/product-detail/C305817.html?s_z=n_q_C305817&globalKeyword=C305817"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "DATASHEET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://www.lcsc.com/datasheet/C305817.pdf?spm=wm.sxq.inf.ggs&lcsc_vid=QlINX1wFTwRcUQcHRFYIVlMHEVJaX1ZUEgQMU1UDT1QxVlNfQ1lYUlxRQ1VcXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4LFEs%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified by"; Value = "C.A.Cuaspa"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20261116"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "726386-2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reel Stock"; Value = "N/A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "C305817"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Usage"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=CON12(Con_1x1_TH_FASTON_6.3mm)
+Add component (AddParameter): Name = "Alternate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.lcsc.com/es/product-detail/C305817.html?s_z=n_q_C305817&globalKeyword=C305817"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "DATASHEET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://www.lcsc.com/datasheet/C305817.pdf?spm=wm.sxq.inf.ggs&lcsc_vid=QlINX1wFTwRcUQcHRFYIVlMHEVJaX1ZUEgQMU1UDT1QxVlNfQ1lYUlxRQ1VcXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4LFEs%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified by"; Value = "C.A.Cuaspa"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20261116"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "726386-2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reel Stock"; Value = "N/A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "C305817"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Usage"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=12V0 Pin=CON1-1
+Added Pin To Net: NetName=12V0 Pin=CON1-1
+Added Pin To Net: NetName=5V0 Pin=CON2-1
+Added Pin To Net: NetName=5V0 Pin=CON2-1
+Added Pin To Net: NetName=3V3 Pin=CON3-1
+Added Pin To Net: NetName=3V3 Pin=CON3-1
+Added Pin To Net: NetName=GND Pin=CON4-1
+Added Pin To Net: NetName=GND Pin=CON4-1
+Added Pin To Net: NetName=GND Pin=CON5-1
+Added Pin To Net: NetName=GND Pin=CON5-1
+Added Pin To Net: NetName=GND Pin=CON6-1
+Added Pin To Net: NetName=GND Pin=CON6-1
+Added Pin To Net: NetName=-12V0 Pin=CON7-1
+Added Pin To Net: NetName=-12V0 Pin=CON7-1
+Added Pin To Net: NetName=1V25 to 15V0 Pin=CON8-1
+Added Pin To Net: NetName=1V25 to 15V0 Pin=CON8-1
+Added Pin To Net: NetName=1V25 to 15V0 Pin=CON9-1
+Added Pin To Net: NetName=1V25 to 15V0 Pin=CON9-1
+Added Pin To Net: NetName=GND Pin=CON10-1
+Added Pin To Net: NetName=GND Pin=CON10-1
+Added Pin To Net: NetName=GND Pin=CON11-1
+Added Pin To Net: NetName=GND Pin=CON11-1
+Added Pin To Net: NetName=GND Pin=CON12-1
+Added Pin To Net: NetName=GND Pin=CON12-1
+Added Class: Name=300_Externals

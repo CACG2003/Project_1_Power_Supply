@@ -1,0 +1,13 @@
+Added Pin To Net: NetName=GND Pin=C220-2
+Added Pin To Net: NetName=GND Pin=C221-2
+Added Pin To Net: NetName=GND Pin=C224-2
+Added Pin To Net: NetName=GND Pin=C225-2
+Added Pin To Net: NetName=GND Pin=CON7-1
+Added Pin To Net: NetName=GND Pin=CON7-1
+Added Pin To Net: NetName=GND Pin=D200-2
+Added Pin To Net: NetName=GND Pin=R210-1
+Added Pin To Net: NetName=GND Pin=R212-1
+Added Pin To Net: NetName=GND Pin=T207-1
+Added Pin To Net: NetName=GND Pin=U203-7
+Added Pin To Net: NetName=GND Pin=U203-9
+Change Net Name : Old Net Name=GND New Net Name=-12V0

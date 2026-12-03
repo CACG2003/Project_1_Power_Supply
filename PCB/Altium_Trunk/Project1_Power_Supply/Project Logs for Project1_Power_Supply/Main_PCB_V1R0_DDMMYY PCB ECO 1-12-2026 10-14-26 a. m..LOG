@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=+24V0 Pin=T206-1
+Removed Pin From Net: NetName=+24V0 Pin=T213-1
+Removed Member From Class: ClassName=200_DC-DC Member=T206
+Removed Member From Class: ClassName=200_DC-DC Member=T213

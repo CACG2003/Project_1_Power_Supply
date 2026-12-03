@@ -1,0 +1,73 @@
+Added Component: Designator=T200(TP_TH_30mil)
+Add component (AddParameter): Name = "Last modified by"; Value = "J.Jaramillo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20240310"; VariantName = "[No Variations]"
+Added Component: Designator=T201(TP_TH_30mil)
+Add component (AddParameter): Name = "Last modified by"; Value = "J.Jaramillo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20240310"; VariantName = "[No Variations]"
+Added Component: Designator=T202(TP_TH_30mil)
+Add component (AddParameter): Name = "Last modified by"; Value = "J.Jaramillo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20240310"; VariantName = "[No Variations]"
+Added Component: Designator=T203(TP_TH_30mil)
+Add component (AddParameter): Name = "Last modified by"; Value = "J.Jaramillo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20240310"; VariantName = "[No Variations]"
+Added Component: Designator=T204(TP_TH_30mil)
+Add component (AddParameter): Name = "Last modified by"; Value = "J.Jaramillo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20240310"; VariantName = "[No Variations]"
+Added Component: Designator=T205(TP_TH_30mil)
+Add component (AddParameter): Name = "Last modified by"; Value = "J.Jaramillo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20240310"; VariantName = "[No Variations]"
+Added Component: Designator=T206(TP_TH_30mil)
+Add component (AddParameter): Name = "Last modified by"; Value = "J.Jaramillo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20240310"; VariantName = "[No Variations]"
+Added Component: Designator=T207(TP_TH_30mil)
+Add component (AddParameter): Name = "Last modified by"; Value = "J.Jaramillo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20240310"; VariantName = "[No Variations]"
+Added Component: Designator=T208(TP_TH_30mil)
+Add component (AddParameter): Name = "Last modified by"; Value = "J.Jaramillo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20240310"; VariantName = "[No Variations]"
+Added Component: Designator=T209(TP_TH_30mil)
+Add component (AddParameter): Name = "Last modified by"; Value = "J.Jaramillo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20240310"; VariantName = "[No Variations]"
+Added Component: Designator=T210(TP_TH_30mil)
+Add component (AddParameter): Name = "Last modified by"; Value = "J.Jaramillo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20240310"; VariantName = "[No Variations]"
+Added Component: Designator=T211(TP_TH_30mil)
+Add component (AddParameter): Name = "Last modified by"; Value = "J.Jaramillo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20240310"; VariantName = "[No Variations]"
+Added Component: Designator=T212(TP_TH_30mil)
+Add component (AddParameter): Name = "Last modified by"; Value = "J.Jaramillo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20240310"; VariantName = "[No Variations]"
+Added Component: Designator=T213(TP_TH_30mil)
+Add component (AddParameter): Name = "Last modified by"; Value = "J.Jaramillo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Last modified date"; Value = "20240310"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=24V0 Pin=T200-1
+Added Pin To Net: NetName=1V25 to 15V0 Pin=T201-1
+Added Pin To Net: NetName=12V0 Pin=T202-1
+Added Pin To Net: NetName=24V0 Pin=T203-1
+Added Pin To Net: NetName=5V0 Pin=T204-1
+Added Pin To Net: NetName=24VDC Pin=T205-1
+Added Pin To Net: NetName=24V0 Pin=T206-1
+Added Pin To Net: NetName=-12V0 Pin=T207-1
+Added Pin To Net: NetName=3V3 Pin=T208-1
+Added Pin To Net: NetName=GND Pin=T209-1
+Added Pin To Net: NetName=GND Pin=T210-1
+Added Pin To Net: NetName=GND Pin=T211-1
+Added Pin To Net: NetName=GND Pin=T212-1
+Added Pin To Net: NetName=24V0 Pin=T213-1
+Added Pin To Net: NetName=24V0 Pin=U200-8
+Added Pin To Net: NetName=24V0 Pin=U202-8
+Added Pin To Net: NetName=24V0 Pin=U204-8
+Added Member To Class: ClassName=200_DC-DC Member=Component T200 TP_1P
+Added Member To Class: ClassName=200_DC-DC Member=Component T201 TP_1P
+Added Member To Class: ClassName=200_DC-DC Member=Component T202 TP_1P
+Added Member To Class: ClassName=200_DC-DC Member=Component T203 TP_1P
+Added Member To Class: ClassName=200_DC-DC Member=Component T204 TP_1P
+Added Member To Class: ClassName=200_DC-DC Member=Component T205 TP_1P
+Added Member To Class: ClassName=200_DC-DC Member=Component T206 TP_1P
+Added Member To Class: ClassName=200_DC-DC Member=Component T207 TP_1P
+Added Member To Class: ClassName=200_DC-DC Member=Component T208 TP_1P
+Added Member To Class: ClassName=200_DC-DC Member=Component T209 TP_1P
+Added Member To Class: ClassName=200_DC-DC Member=Component T210 TP_1P
+Added Member To Class: ClassName=200_DC-DC Member=Component T211 TP_1P
+Added Member To Class: ClassName=200_DC-DC Member=Component T212 TP_1P
+Added Member To Class: ClassName=200_DC-DC Member=Component T213 TP_1P

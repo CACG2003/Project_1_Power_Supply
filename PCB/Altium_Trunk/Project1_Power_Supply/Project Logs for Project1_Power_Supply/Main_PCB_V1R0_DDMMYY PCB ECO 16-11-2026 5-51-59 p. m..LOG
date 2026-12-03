@@ -1,0 +1,25 @@
+Change Component Comment : Designator=CON3 Old Comment=Con_1x1 New Comment=3V3
+Change Component Comment : Designator=CON2 Old Comment=Con_1x1 New Comment=5V
+Change Component Comment : Designator=CON1 Old Comment=Con_1x1 New Comment=12V0
+Change Component Comment : Designator=CON8 Old Comment=Con_1x1 New Comment=+VAR
+Change Component Comment : Designator=CON9 Old Comment=Con_1x1 New Comment=+VAR
+Change Component Comment : Designator=CON7 Old Comment=Con_1x1 New Comment=-12V0
+Change Component Comment : Designator=CON4 Old Comment=Con_1x1 New Comment=GND
+Change Component Comment : Designator=CON5 Old Comment=Con_1x1 New Comment=GND
+Change Component Comment : Designator=CON6 Old Comment=Con_1x1 New Comment=GND
+Change Component Comment : Designator=CON10 Old Comment=Con_1x1 New Comment=GND
+Change Component Comment : Designator=CON11 Old Comment=Con_1x1 New Comment=GND
+Change Component Comment : Designator=CON12 Old Comment=Con_1x1 New Comment=GND
+Change Component Designator: OldDesignator=CON4 NewDesignator=GND
+Added Member To Class: ClassName=300_Externals Member=Component CON1 12V0
+Added Member To Class: ClassName=300_Externals Member=Component CON2 5V
+Added Member To Class: ClassName=300_Externals Member=Component CON3 3V3
+Added Member To Class: ClassName=300_Externals Member=Component CON5 GND
+Added Member To Class: ClassName=300_Externals Member=Component CON6 GND
+Added Member To Class: ClassName=300_Externals Member=Component CON7 -12V0
+Added Member To Class: ClassName=300_Externals Member=Component CON8 +VAR
+Added Member To Class: ClassName=300_Externals Member=Component CON9 +VAR
+Added Member To Class: ClassName=300_Externals Member=Component CON10 GND
+Added Member To Class: ClassName=300_Externals Member=Component CON11 GND
+Added Member To Class: ClassName=300_Externals Member=Component CON12 GND
+Added Member To Class: ClassName=300_Externals Member=Component GND
