@@ -9,7 +9,7 @@
 
   Universidad Tecnológica de Pereira (UTP)
 <p align="center">
-  <img src="DISEÑO_MECÁNICO/NOMBRE_DE_LA_IMAGEN.png"
+  <img src="DISEÑO_MECÁNICO/diseño_mecanico.png"
        alt="Diseño de la fuente de alimentación multisalida"
        width="750">
 </p>
